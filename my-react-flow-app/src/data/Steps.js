@@ -1,0 +1,17 @@
+export const steps = [
+  { order: 1, group: 'رئيس وحدة المشتريات', content: 'مراجعة الاتفاقيات السابقة ...', type: 'process' },
+  { order: 2, group: 'أخصائي المشتريات', content: 'إعداد جدول المقارنة ...', model: 'نموذج معتمد', type: 'predefined-process' },
+  { order: 3, group: 'مقرر لجنة المشتريات', content: 'تنظيم أوراق العمل ...', type: 'process' },
+  { order: 4, yes_step: 5, no_step: 2, type: 'decision', content: 'تنظيم الأوراق', group: 'رئيس وحدة المشتريات' },
+  { order: 5, group: 'أخصائي المشتريات', content: 'التواصل مع الموردين ...', type: 'process' },
+  { order: 6, group: 'رئيس وحدة المشتريات', content: 'تحديث بيانات الموردين ...', type: 'predefined-process' },
+  { order: 7, group: 'مقرر لجنة المشتريات', content: 'توثيق ملاحظات اللجنة ...', model: 'نموذج معتمد', type: 'process' },
+  { order: 8, yes_step: 9, no_step: 10, type: 'decision', content: 'توثيق الملاحظات', group: 'مقرر لجنة المشتريات' },
+  { order: 9, group: 'رئيس وحدة المشتريات', content: 'تقديم التوصيات للإدارة العليا ...', type: 'process' },
+  { order: 10, group: 'أخصائي المشتريات', content: 'إعداد مسودة أمر الشراء ...', model: 'نموذج معتمد', type: 'predefined-process' },
+  { order: 11, group: 'أخصائي المشتريات', content: 'استلام الفواتير ...', model: 'نموذج معتمد', type: 'process' },
+  { order: 12, group: 'رئيس وحدة المشتريات', content: 'اعتماد المدفوعات ...', type: 'process' },
+  { order: 13, group: 'مقرر لجنة المشتريات', content: 'إعداد تقرير مفصل ...', model: 'نموذج معتمد', type: 'predefined-process' },
+  { order: 14, group: 'أخصائي المشتريات', content: 'تنسيق جداول التسليم ...', type: 'process' },
+  { order: 15, group: 'رئيس وحدة المشتريات', content: 'أرشفة جميع الوثائق ...', type: 'process' },
+];
